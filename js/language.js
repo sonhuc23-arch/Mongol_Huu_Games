@@ -41,7 +41,7 @@
       "meta.about.desc": "Mongol_Huu Games бие даасан тоглоом хөгжүүлэгч студийн тухай.",
       "meta.contact.title": "Холбоо барих",
       "meta.contact.desc": "Mongol_Huu Games студитэй холбогдох.",
-      "meta.upload.title": "Тоглоом байршуулах | Mongol_Huu Games",
+      "meta.upload.title": "Тоглоом байршуулах",
       "meta.upload.desc": "Тоглоомоо Mongol_Huu Games сайтад нийтлэх заавар.",
 
       /* Hero */
@@ -228,7 +228,7 @@
       "meta.about.desc": "About Mongol_Huu Games, an independent game development studio.",
       "meta.contact.title": "Contact",
       "meta.contact.desc": "Get in touch with Mongol_Huu Games.",
-      "meta.upload.title": "Publish a game | Mongol_Huu Games",
+      "meta.upload.title": "Publish a game",
       "meta.upload.desc": "How to publish your game on the Mongol_Huu Games website.",
 
       "hero.tagline": "CREATE. PLAY. CONQUER.",
