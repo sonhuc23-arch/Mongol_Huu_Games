@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mongol_Huu Games — Бие даасан тоглоом хөгжүүлэгч студи</title>
+  <meta name="description" content="Mongol_Huu Games бол түүх, стратеги, адал явдлаас санаа авсан өвөрмөц тоглоом болон туршилтын төслүүд бүтээдэг бие даасан студи.">
+  <meta name="theme-color" content="#05080e">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Mongol_Huu Games">
+
+  <!-- Social sharing preview (Facebook, Messenger, X, Discord).
+       After publishing, replace "assets/images/og-image.png" in the two image lines below
+       with the full address, for example:
+       https://USERNAME.github.io/REPOSITORY/assets/images/og-image.png -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mongol_Huu Games">
+  <meta property="og:title" content="Mongol_Huu Games — Бие даасан тоглоом хөгжүүлэгч студи">
+  <meta property="og:description" content="Mongol_Huu Games бол түүх, стратеги, адал явдлаас санаа авсан өвөрмөц тоглоом болон туршилтын төслүүд бүтээдэг бие даасан студи.">
+  <meta property="og:image" content="assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="mn_MN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mongol_Huu Games — Бие даасан тоглоом хөгжүүлэгч студи">
+  <meta name="twitter:description" content="Mongol_Huu Games бол түүх, стратеги, адал явдлаас санаа авсан өвөрмөц тоглоом болон туршилтын төслүүд бүтээдэг бие даасан студи.">
+  <meta name="twitter:image" content="assets/images/og-image.png">
+
+  <!-- Favicons -->
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="assets/icons/site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Applies the saved language before the page appears -->
+  <script>
+    (function () {
+      try {
+        var p = new URLSearchParams(location.search).get("lang");
+        var l = p || localStorage.getItem("mh-lang");
+        if (l === "en") {
+          var d = document.documentElement;
+          d.lang = "en";
+          d.classList.add("i18n-wait");
+          setTimeout(function () { d.classList.remove("i18n-wait"); }, 1500);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script src="js/games.js" defer></script>
+  <script src="js/language.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Mongol_Huu Games", "slogan": "CREATE. PLAY. CONQUER.", "description": "Independent game development studio creating original games and experimental projects."}</script>
+</head>
+<body data-page="home" data-title-key="meta.home.title" data-desc-key="meta.home.desc">
+  <a class="skip-link" href="#main" data-i18n="skip">Үндсэн агуулга руу шилжих</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Mongol_Huu Games"><svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5 C38.5 15 39.5 23.5 32 35 C24.5 23.5 25.5 15 32 5 Z" fill="#5aaeff"/><rect x="21" y="35" width="22" height="3.6" rx="1" fill="#2f8cff"/><path d="M24.5 39.2 Q32 54 39.5 39.2 Q40.5 50 34.6 57 L29.4 57 Q23.5 50 24.5 39.2 Z" fill="#1d5fc0"/><rect x="30.4" y="38" width="3.2" height="22" fill="#2f8cff"/></svg><span class="brand__text" aria-hidden="true"><span class="brand__name">Mongol<span class="u">_</span>Huu</span><span class="brand__games">GAMES</span></span></a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Үндсэн цэс" data-i18n-attr="aria-label:nav.main">
+        <ul>
+          <li><a href="index.html" data-nav="home" data-i18n="nav.home">Нүүр</a></li>
+          <li><a href="index.html#games" data-nav="games" data-i18n="nav.games">Тоглоомууд</a></li>
+          <li><a href="about.html" data-nav="about" data-i18n="nav.about">Бидний тухай</a></li>
+          <li><a href="contact.html" data-nav="contact" data-i18n="nav.contact">Холбоо барих</a></li>
+          <li><a href="upload.html" data-nav="upload" data-i18n="nav.upload">Тоглоом нэмэх</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Хэл сонгох" data-i18n-attr="aria-label:nav.language">
+          <button type="button" data-lang-option="mn" aria-pressed="true" lang="mn">MN</button>
+          <button type="button" data-lang-option="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Цэс">
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__content">
+        <h1 class="wordmark" id="hero-title">
+          <span class="wordmark__main">Mongol<span class="wordmark__bar" aria-hidden="true"></span><span class="sr-only">_</span>Huu</span>
+          <span class="wordmark__sub">Games</span>
+        </h1>
+        <p class="hero__tagline" data-i18n="hero.tagline">БҮТЭЭ. ТОГЛО. ЭЗЭЛ.</p>
+        <p class="hero__text">
+          <span class="hero__type" data-i18n="brand.type">Бие даасан тоглоом хөгжүүлэгч студи</span>
+          <span data-i18n="hero.text">Бид түүх, стратеги, адал явдлаас санаа авсан өвөрмөц тоглоомууд болон туршилтын төслүүд бүтээдэг.</span>
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#games" data-i18n="hero.explore">Тоглоомуудыг үзэх</a>
+          <a class="btn btn--ghost" href="about.html" data-i18n="hero.about">Студийн тухай</a>
+          <a class="btn btn--ghost" href="upload.html" data-i18n="hero.upload">Тоглоом байршуулах</a>
+        </div>
+      </div>
+      <svg class="hero__ridge" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><defs><filter id="ridge-glow" x="-5%" y="-50%" width="110%" height="200%"><feGaussianBlur stdDeviation="4"/></filter></defs><path d="M0 260 L0 125 L20 118 L40 116 L60 115 L80 119 L100 127 L120 138 L140 147 L160 159 L180 163 L200 166 L220 166 L240 166 L260 162 L280 160 L300 158 L320 161 L340 163 L360 166 L380 170 L400 169 L420 165 L440 160 L460 149 L480 137 L500 127 L520 116 L540 111 L560 109 L580 111 L600 115 L620 115 L640 118 L660 117 L680 113 L700 106 L720 104 L740 97 L760 98 L780 99 L800 103 L820 110 L840 115 L860 120 L880 123 L900 120 L920 112 L940 104 L960 94 L980 86 L1000 83 L1020 78 L1040 81 L1060 83 L1080 85 L1100 84 L1120 83 L1140 79 L1160 75 L1180 73 L1200 69 L1220 69 L1240 70 L1260 80 L1280 91 L1300 103 L1320 114 L1340 120 L1360 126 L1380 130 L1400 130 L1420 129 L1440 127 L1460 129 L1480 130 L1500 139 L1520 145 L1540 149 L1560 151 L1580 153 L1600 151 L1600 260 Z" fill="#0b1a36"/><path d="M0 125 L20 118 L40 116 L60 115 L80 119 L100 127 L120 138 L140 147 L160 159 L180 163 L200 166 L220 166 L240 166 L260 162 L280 160 L300 158 L320 161 L340 163 L360 166 L380 170 L400 169 L420 165 L440 160 L460 149 L480 137 L500 127 L520 116 L540 111 L560 109 L580 111 L600 115 L620 115 L640 118 L660 117 L680 113 L700 106 L720 104 L740 97 L760 98 L780 99 L800 103 L820 110 L840 115 L860 120 L880 123 L900 120 L920 112 L940 104 L960 94 L980 86 L1000 83 L1020 78 L1040 81 L1060 83 L1080 85 L1100 84 L1120 83 L1140 79 L1160 75 L1180 73 L1200 69 L1220 69 L1240 70 L1260 80 L1280 91 L1300 103 L1320 114 L1340 120 L1360 126 L1380 130 L1400 130 L1420 129 L1440 127 L1460 129 L1480 130 L1500 139 L1520 145 L1540 149 L1560 151 L1580 153 L1600 151" fill="none" stroke="#3a97ff" stroke-width="3" opacity=".55" filter="url(#ridge-glow)"/><path d="M0 125 L20 118 L40 116 L60 115 L80 119 L100 127 L120 138 L140 147 L160 159 L180 163 L200 166 L220 166 L240 166 L260 162 L280 160 L300 158 L320 161 L340 163 L360 166 L380 170 L400 169 L420 165 L440 160 L460 149 L480 137 L500 127 L520 116 L540 111 L560 109 L580 111 L600 115 L620 115 L640 118 L660 117 L680 113 L700 106 L720 104 L740 97 L760 98 L780 99 L800 103 L820 110 L840 115 L860 120 L880 123 L900 120 L920 112 L940 104 L960 94 L980 86 L1000 83 L1020 78 L1040 81 L1060 83 L1080 85 L1100 84 L1120 83 L1140 79 L1160 75 L1180 73 L1200 69 L1220 69 L1240 70 L1260 80 L1280 91 L1300 103 L1320 114 L1340 120 L1360 126 L1380 130 L1400 130 L1420 129 L1440 127 L1460 129 L1480 130 L1500 139 L1520 145 L1540 149 L1560 151 L1580 153 L1600 151" fill="none" stroke="#79b9ff" stroke-width="1.2" opacity=".8"/><path d="M0 260 L0 178 L20 176 L40 174 L60 173 L80 168 L100 166 L120 166 L140 166 L160 165 L180 167 L200 169 L220 172 L240 167 L260 164 L280 157 L300 150 L320 145 L340 138 L360 135 L380 136 L400 137 L420 138 L440 143 L460 144 L480 146 L500 144 L520 143 L540 142 L560 143 L580 143 L600 146 L620 151 L640 158 L660 165 L680 175 L700 179 L720 181 L740 179 L760 177 L780 173 L800 171 L820 168 L840 170 L860 171 L880 174 L900 180 L920 179 L940 182 L960 180 L980 175 L1000 173 L1020 172 L1040 171 L1060 171 L1080 175 L1100 181 L1120 186 L1140 193 L1160 198 L1180 200 L1200 202 L1220 200 L1240 199 L1260 194 L1280 194 L1300 193 L1320 197 L1340 200 L1360 201 L1380 201 L1400 200 L1420 194 L1440 189 L1460 182 L1480 174 L1500 167 L1520 162 L1540 160 L1560 161 L1580 162 L1600 163 L1600 260 Z" fill="#08111f"/><path d="M0 260 L0 229 L20 226 L40 226 L60 222 L80 220 L100 221 L120 223 L140 222 L160 226 L180 227 L200 227 L220 228 L240 227 L260 224 L280 223 L300 219 L320 213 L340 213 L360 210 L380 211 L400 211 L420 210 L440 209 L460 210 L480 209 L500 205 L520 200 L540 201 L560 200 L580 201 L600 203 L620 206 L640 209 L660 211 L680 214 L700 216 L720 217 L740 216 L760 216 L780 214 L800 215 L820 217 L840 218 L860 221 L880 222 L900 221 L920 222 L940 221 L960 219 L980 216 L1000 214 L1020 214 L1040 215 L1060 216 L1080 219 L1100 220 L1120 221 L1140 225 L1160 226 L1180 230 L1200 228 L1220 229 L1240 228 L1260 229 L1280 232 L1300 234 L1320 234 L1340 239 L1360 240 L1380 244 L1400 240 L1420 238 L1440 238 L1460 233 L1480 228 L1500 229 L1520 228 L1540 225 L1560 224 L1580 227 L1600 225 L1600 260 Z" fill="#05080e"/></svg>
+    </section>
+
+    <section class="section" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-head__title" id="featured-title" data-i18n="home.featured.title">Онцлох тоглоомууд</h2>
+            <p class="section-head__text" data-i18n="home.featured.text">Студийн гол төслүүд.</p>
+          </div>
+        </div>
+        <div class="featured-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="latest-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-head__title" id="latest-title" data-i18n="home.latest.title">Сүүлд гарсан</h2>
+            <p class="section-head__text" data-i18n="home.latest.text">Хамгийн сүүлийн хувилбарууд болон шинэ төслүүд.</p>
+          </div>
+          <a class="section-head__link" href="#games" data-i18n="home.viewAll">Бүх тоглоомыг үзэх</a>
+        </div>
+        <ul class="row-list" id="latest-list"></ul>
+      </div>
+    </section>
+
+    <section class="section section--panel" id="games" aria-labelledby="library-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-head__title" id="library-title" data-i18n="home.library.title">Тоглоомын сан</h2>
+            <p class="section-head__text" data-i18n="home.library.text">Бүх тоглоомыг хайж, төрлөөр нь шүүж үзээрэй.</p>
+          </div>
+        </div>
+
+        <div class="library-tools">
+          <div class="search">
+            <label class="sr-only" for="game-search" data-i18n="filter.search">Тоглоом хайх</label>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <input id="game-search" type="search" autocomplete="off" spellcheck="false"
+                   placeholder="Нэр, төрөл, тайлбараар хайх…" data-i18n-attr="placeholder:filter.searchPlaceholder">
+          </div>
+          <div class="filter-group" role="group" aria-labelledby="genre-label">
+            <span class="filter-group__label" id="genre-label" data-i18n="filter.genre">Төрөл</span>
+            <div class="chips" id="genre-filters"></div>
+          </div>
+          <div class="filter-group" role="group" aria-labelledby="platform-label">
+            <span class="filter-group__label" id="platform-label" data-i18n="filter.platform">Платформ</span>
+            <div class="chips" id="platform-filters"></div>
+          </div>
+        </div>
+
+        <div class="library-status"><span id="result-count" role="status" aria-live="polite"></span></div>
+        <div class="game-grid" id="game-grid"></div>
+        <div class="empty-state" id="library-empty" hidden>
+          <p data-empty-text></p>
+          <button class="btn btn--ghost" type="button" data-clear-filters data-i18n="filter.clear">Шүүлтүүрийг арилгах</button>
+          <a class="btn btn--primary" href="upload.html" data-i18n="hero.upload">Тоглоом байршуулах</a>
+        </div>
+        <noscript><p class="empty-state">Тоглоомын жагсаалтыг харахын тулд хөтөч дээрээ JavaScript-ийг идэвхжүүлнэ үү. / Turn on JavaScript in your browser to see the game list.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Mongol_Huu Games"><svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5 C38.5 15 39.5 23.5 32 35 C24.5 23.5 25.5 15 32 5 Z" fill="#5aaeff"/><rect x="21" y="35" width="22" height="3.6" rx="1" fill="#2f8cff"/><path d="M24.5 39.2 Q32 54 39.5 39.2 Q40.5 50 34.6 57 L29.4 57 Q23.5 50 24.5 39.2 Z" fill="#1d5fc0"/><rect x="30.4" y="38" width="3.2" height="22" fill="#2f8cff"/></svg><span class="brand__text" aria-hidden="true"><span class="brand__name">Mongol<span class="u">_</span>Huu</span><span class="brand__games">GAMES</span></span></a>
+          <p class="footer-tagline" data-i18n="hero.tagline">БҮТЭЭ. ТОГЛО. ЭЗЭЛ.</p>
+          <p data-i18n="brand.type">Бие даасан тоглоом хөгжүүлэгч студи</p>
+        </div>
+        <div>
+          <h2 class="footer-title" data-i18n="footer.nav">Цэс</h2>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">Нүүр</a></li>
+            <li><a href="index.html#games" data-i18n="nav.games">Тоглоомууд</a></li>
+            <li><a href="about.html" data-i18n="nav.about">Бидний тухай</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Холбоо барих</a></li>
+            <li><a href="upload.html" data-i18n="nav.upload">Тоглоом нэмэх</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title" data-i18n="footer.follow">Биднийг дагаарай</h2>
+          <ul class="footer-social" id="footer-social"></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Mongol_Huu Games. <span data-i18n="footer.rights">Бүх эрх хуулиар хамгаалагдсан.</span></span>
+        <span>CREATE. PLAY. CONQUER.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

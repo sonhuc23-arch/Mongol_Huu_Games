@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тоглоом байршуулах | Mongol_Huu Games</title>
+  <meta name="description" content="Өөрийн тоглоомыг Mongol_Huu Games сайтад нийтлэх заавар.">
+  <meta name="theme-color" content="#05080e">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Mongol_Huu Games">
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="assets/icons/site.webmanifest">
+  <link rel="preload" href="assets/fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      try {
+        var p = new URLSearchParams(location.search).get("lang");
+        var l = p || localStorage.getItem("mh-lang");
+        if (l === "en") {
+          var d = document.documentElement;
+          d.lang = "en";
+          d.classList.add("i18n-wait");
+          setTimeout(function () { d.classList.remove("i18n-wait"); }, 1500);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script src="js/games.js" defer></script>
+  <script src="js/language.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="upload" data-title-key="meta.upload.title" data-desc-key="meta.upload.desc">
+  <a class="skip-link" href="#main" data-i18n="skip">Үндсэн агуулга руу шилжих</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Mongol_Huu Games"><svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5 C38.5 15 39.5 23.5 32 35 C24.5 23.5 25.5 15 32 5 Z" fill="#5aaeff"/><rect x="21" y="35" width="22" height="3.6" rx="1" fill="#2f8cff"/><path d="M24.5 39.2 Q32 54 39.5 39.2 Q40.5 50 34.6 57 L29.4 57 Q23.5 50 24.5 39.2 Z" fill="#1d5fc0"/><rect x="30.4" y="38" width="3.2" height="22" fill="#2f8cff"/></svg><span class="brand__text" aria-hidden="true"><span class="brand__name">Mongol<span class="u">_</span>Huu</span><span class="brand__games">GAMES</span></span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Үндсэн цэс" data-i18n-attr="aria-label:nav.main">
+        <ul>
+          <li><a href="index.html" data-nav="home" data-i18n="nav.home">Нүүр</a></li>
+          <li><a href="index.html#games" data-nav="games" data-i18n="nav.games">Тоглоомууд</a></li>
+          <li><a href="about.html" data-nav="about" data-i18n="nav.about">Бидний тухай</a></li>
+          <li><a href="contact.html" data-nav="contact" data-i18n="nav.contact">Холбоо барих</a></li>
+          <li><a href="upload.html" data-nav="upload" data-i18n="nav.upload">Тоглоом нэмэх</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Хэл сонгох" data-i18n-attr="aria-label:nav.language">
+          <button type="button" data-lang-option="mn" aria-pressed="true" lang="mn">MN</button>
+          <button type="button" data-lang-option="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Цэс">
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title" data-i18n="upload.title">Өөрийн тоглоомыг байршуулах</h1>
+        <p class="page-hero__lead" data-i18n="upload.lead">Тоглоомын файлаа GitHub Releases-д оруулаад, доорх заавраар сайтад нийтлээрэй.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice" data-i18n="upload.notice">Энэ сайт статик тул эндээс шууд файл хадгалах боломжгүй. GitHub Releases нь тоглоомын файлыг найдвартай хадгалж, татах холбоос үүсгэнэ. Оруулсан файлыг олон нийт татаж авах боломжтой.</div>
+        <ol class="upload-steps">
+          <li>
+            <h2 data-i18n="upload.step1.title">Тоглоомоо ZIP файл болго</h2>
+            <p data-i18n="upload.step1.text">Windows тоглоом бол ажиллуулах .exe болон түүнд хэрэгтэй файлуудаа нэг хавтаст хийж ZIP болго. Browser тоглоом бол ажиллах index.html болон asset-уудаа ZIP болго. Файлын нэрэнд зай бүү ашигла.</p>
+          </li>
+          <li>
+            <h2 data-i18n="upload.step2.title">GitHub Releases-д файлаа upload хий</h2>
+            <p data-i18n="upload.step2.text">Доорх товчийг дарж шинэ release нээ. Tag-д v1.0.0 шиг хувилбарын дугаар өгөөд, ZIP файлаа Assets хэсэгт чирж оруулан release-ээ нийтэл.</p>
+            <a class="btn btn--primary" href="https://github.com/sonhuc23-arch/Mongol_Huu_Games/releases/new" target="_blank" rel="noopener noreferrer" data-i18n="upload.releaseButton">GitHub Releases нээх</a>
+          </li>
+          <li>
+            <h2 data-i18n="upload.step3.title">Татах холбоосоо хуул</h2>
+            <p data-i18n="upload.step3.text">Нийтэлсэн release-ийн Assets хэсгээс ZIP файлын нэр дээр дарж холбоосыг хуул. Холбоос нь /releases/download/.../тоглоом.zip гэж төгссөн байна.</p>
+          </li>
+          <li>
+            <h2 data-i18n="upload.step4.title">Тоглоомоо сайтын жагсаалтад нэм</h2>
+            <p data-i18n="upload.step4.text">Доорх товчоор js/games.js файлыг нээ. window.MH_GAMES жагсаалтын дотор өөрийн тоглоомын мэдээллийг бичээд downloadUrl талбарт хуулсан холбоосоо тавь. Хадгалахын тулд Commit changes дар.</p>
+            <a class="btn btn--ghost" href="https://github.com/sonhuc23-arch/Mongol_Huu_Games/edit/main/js/games.js" target="_blank" rel="noopener noreferrer" data-i18n="upload.editButton">Тоглоомын жагсаалт нээх</a>
+          </li>
+        </ol>
+        <div class="upload-template">
+          <h2 data-i18n="upload.template.title">Тоглоомын мэдээллийн жишээ</h2>
+          <p data-i18n="upload.template.text">Энэ жишээг хуулж, өөрийн мэдээллээр солиод window.MH_GAMES = [ ] дотор байрлуул. downloadUrl-д өөрийн ZIP холбоосыг тавих хүртэл хоосон үлдээ.</p>
+          <pre><code>{
+  id: "my-game",
+  title: { mn: "Миний тоглоом", en: "My Game" },
+  shortDescription: { mn: "Товч тайлбар", en: "A short description" },
+  description: { mn: "Дэлгэрэнгүй тайлбар", en: "A longer description" },
+  features: { mn: ["Онцлог"], en: ["Feature"] },
+  cover: "assets/images/my-game-cover.jpg",
+  screenshots: [],
+  genre: ["adventure"],
+  platform: ["windows"],
+  version: "1.0.0",
+  fileSize: "500 MB",
+  releaseDate: "",
+  status: "coming-soon",
+  downloadUrl: "",
+  playUrl: "",
+  requirements: {}
+}</code></pre>
+        </div>
+        <p class="upload-help" data-i18n="upload.help">Cover зургийг assets/images/ хавтаст тусад нь upload хийгээд cover талбарт замыг нь бич. Жагсаалтыг хадгалсны дараа сайт шинэчлэгдэхэд хэдэн минут шаардагдаж болно.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Mongol_Huu Games"><svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5 C38.5 15 39.5 23.5 32 35 C24.5 23.5 25.5 15 32 5 Z" fill="#5aaeff"/><rect x="21" y="35" width="22" height="3.6" rx="1" fill="#2f8cff"/><path d="M24.5 39.2 Q32 54 39.5 39.2 Q40.5 50 34.6 57 L29.4 57 Q23.5 50 24.5 39.2 Z" fill="#1d5fc0"/><rect x="30.4" y="38" width="3.2" height="22" fill="#2f8cff"/></svg><span class="brand__text" aria-hidden="true"><span class="brand__name">Mongol<span class="u">_</span>Huu</span><span class="brand__games">GAMES</span></span></a>
+          <p class="footer-tagline" data-i18n="hero.tagline">БҮТЭЭ. ТОГЛО. ЭЗЭЛ.</p>
+          <p data-i18n="brand.type">Бие даасан тоглоом хөгжүүлэгч студи</p>
+        </div>
+        <div>
+          <h2 class="footer-title" data-i18n="footer.nav">Цэс</h2>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">Нүүр</a></li>
+            <li><a href="index.html#games" data-i18n="nav.games">Тоглоомууд</a></li>
+            <li><a href="about.html" data-i18n="nav.about">Бидний тухай</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Холбоо барих</a></li>
+            <li><a href="upload.html" data-i18n="nav.upload">Тоглоом нэмэх</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title" data-i18n="footer.follow">Биднийг дагаарай</h2>
+          <ul class="footer-social" id="footer-social"></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Mongol_Huu Games. <span data-i18n="footer.rights">Бүх эрх хуулиар хамгаалагдсан.</span></span>
+        <span>CREATE. PLAY. CONQUER.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
