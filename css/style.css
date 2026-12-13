@@ -399,6 +399,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .btn--block { width: 100%; }
 .btn[disabled] { opacity: 0.45; cursor: not-allowed; box-shadow: none; }
 .btn[disabled]:hover { background: var(--blue); }
+.btn[hidden] { display: none; }
 
 /* ---------- Hero (home) ---------- */
 .hero {
